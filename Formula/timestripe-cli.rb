@@ -5,13 +5,13 @@
 class TimestripeCli < Formula
   desc "Command-line interface for Timestripe."
   homepage "https://github.com/timestripe/timestripe-cli"
-  version "0.5.0"
+  version "0.5.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/timestripe/timestripe-cli/releases/download/v0.5.0/timestripe_0.5.0_macOS_x86_64.tar.gz"
-      sha256 "2c47269998547f6208c7927357f68879853a9eac0349ee37e6cfd5558665e4a9"
+      url "https://github.com/timestripe/timestripe-cli/releases/download/v0.5.1/timestripe_0.5.1_macOS_x86_64.tar.gz"
+      sha256 "a111fca703f8161f43d91a7df5ec1a9d3f584ec45f156b5c11bdb9e1387175e7"
 
       define_method(:install) do
         bin.install "timestripe"
@@ -19,8 +19,8 @@ class TimestripeCli < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/timestripe/timestripe-cli/releases/download/v0.5.0/timestripe_0.5.0_macOS_arm64.tar.gz"
-      sha256 "18b21a127d075fd5bed79ba53dade83bc993054ac10010729932e9eb5c30a9cc"
+      url "https://github.com/timestripe/timestripe-cli/releases/download/v0.5.1/timestripe_0.5.1_macOS_arm64.tar.gz"
+      sha256 "77dbb89ae72c158688bdeef93728c31df330e66fc6505b5cfc276a6494682718"
 
       define_method(:install) do
         bin.install "timestripe"
@@ -31,16 +31,16 @@ class TimestripeCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/timestripe/timestripe-cli/releases/download/v0.5.0/timestripe_0.5.0_linux_x86_64.tar.gz"
-      sha256 "d1f919ed6dda2e5771edad9d19e68c48831d1ee0e36255e0343a6a5b1f5e0a18"
+      url "https://github.com/timestripe/timestripe-cli/releases/download/v0.5.1/timestripe_0.5.1_linux_x86_64.tar.gz"
+      sha256 "8cd3a8516590730088182f203fee56ee815bb8dedec9ceb380634b1b4f8651b2"
       define_method(:install) do
         bin.install "timestripe"
         generate_completions_from_executable(bin/"timestripe", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/timestripe/timestripe-cli/releases/download/v0.5.0/timestripe_0.5.0_linux_arm64.tar.gz"
-      sha256 "8c0fff146e0be7530158419a09cbe26e03d6ea8fe93a1f6c30bdc9209e2bdbda"
+      url "https://github.com/timestripe/timestripe-cli/releases/download/v0.5.1/timestripe_0.5.1_linux_arm64.tar.gz"
+      sha256 "dd221cc0ae1ee8caff4c3f1b4ac23d1300c69584dae1e0d39e5d8f49232843f5"
       define_method(:install) do
         bin.install "timestripe"
         generate_completions_from_executable(bin/"timestripe", "completion")
